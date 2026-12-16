@@ -1,0 +1,24 @@
+<html>
+<head>
+<title>CSS Counters</title>
+<style>
+body{
+font-family:Arial;
+}
+body{
+countet-reset:heading;
+}
+h2::before{
+counter-increment:heading;
+content:"Chapter "counter(heading) ":";
+color: blue;
+}
+</style>
+</head>
+<body>
+<h2>Introduction to HTML</h2>
+<h2>Introduction to CSS</h2>
+<h2>Introduction to JavaScript</h2>
+<h2>Introduction to Database</h2>
+</body>
+</html>
